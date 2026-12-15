@@ -504,6 +504,20 @@ class NFComXmlBuilder
                     if(isset($item['impostos']['indSemCST'])){
                         $xml .= '<imposto>';
                             $xml .= '<indSemCST>1</indSemCST>';
+                            $xml .= '<IBSCBS>';
+                                $xml .= '<CST>000</CST>';
+                                $xml .= '<cClassTrib>000001</cClassTrib>';
+                                $xml .= '<gTribSN>';
+                                    $xml .= '<gIBSSN>';
+                                        $xml .= '<pIBSSN>0.00</pIBSSN>';
+                                        $xml .= '<vIBSSN>0.00</vIBSSN>';
+                                    $xml .= '</gIBSSN>';
+                                    $xml .= '<gCBSSN>';
+                                        $xml .= '<pCBSSN>0.00</pCBSSN>';
+                                        $xml .= '<vCBSSN>0.00</vCBSSN>';
+                                    $xml .= '</gCBSSN>';
+                                $xml .= '</gTribSN>';
+                            $xml .= '</IBSCBS>';
                         $xml .= '</imposto>';
                     }else{
                         $xml .= '<imposto><ICMSSN><CST>90</CST><indSN>1</indSN>';
